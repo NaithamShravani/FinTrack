@@ -1,0 +1,244 @@
+/* FinTrack Custom SaaS Light Theme Styles */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: #0F172A;
+}
+
+/* Main canvas */
+.stApp {
+    background-color: #F8FAFC;
+}
+
+/* Hide default multipage nav if st.navigation handles it cleanly, keep clean header */
+header[data-testid="stHeader"] {
+    background-color: rgba(248, 250, 252, 0.85);
+    backdrop-filter: blur(8px);
+}
+
+/* Main container padding */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    max-width: 1280px;
+}
+
+/* Sidebar styling */
+section[data-testid="stSidebar"] {
+    background-color: #FFFFFF;
+    border-right: 1px solid #E2E8F0;
+}
+
+.fintrack-brand {
+    padding: 0.5rem 0.25rem 1rem 0.25rem;
+    border-bottom: 1px solid #E2E8F0;
+    margin-bottom: 1rem;
+}
+
+.fintrack-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #0F172A;
+    letter-spacing: -0.02em;
+}
+
+.fintrack-logo-badge {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #4F46E5 0%, #6366F1 60%, #3B82F6 100%);
+    color: #FFFFFF;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1rem;
+    box-shadow: 0 4px 10px rgba(79, 70, 229, 0.25);
+}
+
+.fintrack-tagline {
+    font-size: 0.78rem;
+    color: #64748B;
+    margin-top: 0.35rem;
+    line-height: 1.35;
+}
+
+/* Page header */
+.page-header {
+    margin-bottom: 1.5rem;
+}
+
+.page-title {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #0F172A;
+    letter-spacing: -0.02em;
+    margin: 0;
+}
+
+.page-subtitle {
+    font-size: 0.95rem;
+    color: #64748B;
+    margin-top: 0.25rem;
+}
+
+/* SaaS KPI Cards */
+.kpi-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 14px;
+    padding: 1.2rem 1.35rem;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05), 0 4px 12px rgba(15, 23, 42, 0.03);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    height: 100%;
+}
+
+.kpi-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.07);
+}
+
+.kpi-label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #64748B;
+    margin-bottom: 0.45rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.kpi-value {
+    font-size: 1.65rem;
+    font-weight: 700;
+    color: #0F172A;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+}
+
+.kpi-delta {
+    font-size: 0.8rem;
+    margin-top: 0.45rem;
+    font-weight: 500;
+}
+
+.kpi-positive { color: #059669; }
+.kpi-negative { color: #E11D48; }
+.kpi-neutral  { color: #64748B; }
+.kpi-accent   { color: #4F46E5; }
+
+/* Content Cards */
+.saas-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 14px;
+    padding: 1.25rem 1.4rem;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05), 0 4px 12px rgba(15, 23, 42, 0.03);
+    margin-bottom: 1rem;
+}
+
+.card-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #0F172A;
+    margin-bottom: 0.85rem;
+}
+
+/* Status pills */
+.status-pill {
+    display: inline-block;
+    padding: 0.2rem 0.6rem;
+    border-radius: 9999px;
+    font-size: 0.74rem;
+    font-weight: 600;
+}
+
+.pill-success { background-color: #ECFDF5; color: #059669; }
+.pill-warning { background-color: #FFFBEB; color: #D97706; }
+.pill-danger  { background-color: #FFF1F2; color: #E11D48; }
+.pill-info    { background-color: #EEF2FF; color: #4F46E5; }
+
+/* Custom progress bar */
+.progress-track {
+    width: 100%;
+    height: 10px;
+    background-color: #F1F5F9;
+    border-radius: 9999px;
+    overflow: hidden;
+    margin: 0.5rem 0;
+}
+
+.progress-fill {
+    height: 100%;
+    border-radius: 9999px;
+    transition: width 0.3s ease;
+}
+
+/* Empty state card */
+.empty-state {
+    background-color: #FFFFFF;
+    border: 1px dashed #CBD5E1;
+    border-radius: 16px;
+    padding: 2.5rem 1.5rem;
+    text-align: center;
+    margin: 1rem 0;
+}
+
+.empty-state-icon {
+    font-size: 2.2rem;
+    margin-bottom: 0.6rem;
+}
+
+.empty-state-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #0F172A;
+    margin-bottom: 0.35rem;
+}
+
+.empty-state-desc {
+    font-size: 0.9rem;
+    color: #64748B;
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+/* Style native Streamlit containers with border=True nicely */
+div[data-testid="stVerticalBlockBorderWrapper"] {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0 !important;
+    border-radius: 14px !important;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+
+/* Primary button polish */
+.stButton > button[kind="primary"] {
+    background: linear-gradient(135deg, #4F46E5 0%, #6366F1 100%);
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.stButton > button {
+    border-radius: 10px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .block-container {
+        padding-top: 1rem;
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+    .kpi-value {
+        font-size: 1.35rem;
+    }
+}
