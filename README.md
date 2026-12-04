@@ -2,7 +2,7 @@
 
 > **Understand your money. Control your future.**
 
-**FinTrack** is a production-structured, persistent personal finance management and expense analytics web application built with **Python**, **Streamlit**, **SQLite**, **Pandas**, and **Plotly**. Designed with a clean, SaaS-style light interface, FinTrack empowers students and young professionals to track cash flow in Indian Rupees (`₹`), enforce monthly budgets with automated threshold alerts, plan savings milestones, import/export bank-style CSV statements, and uncover spending patterns through interactive visual analytics.
+**FinTrack** is a modular, database-backed personal finance management and expense analytics web application built with **Python**, **Streamlit**, **SQLite**, **Pandas**, and **Plotly**. Designed with a clean, SaaS-style light interface, FinTrack empowers students and young professionals to track cash flow in Indian Rupees (`₹`), enforce monthly budgets with automated threshold alerts, plan savings milestones, import/export bank-style CSV statements, and uncover spending patterns through interactive visual analytics.
 
 ---
 
@@ -103,7 +103,7 @@ FinTrack/
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/<your-username>/FinTrack.git
+   git clone https://github.com/NaithamShravani/FinTrack.git
    cd FinTrack
    ```
 
@@ -142,20 +142,6 @@ FinTrack initializes four SQLite tables automatically via `database.init_db()` u
 - **`budgets`**: Stores monthly spending limits per category or `'Overall'` (`id`, `category`, `monthly_limit`, `month`, `year`) with a `UNIQUE(category, month, year)` constraint.
 - **`savings_goals`**: Stores savings targets and progress (`id`, `goal_name`, `target_amount`, `current_amount`, `target_date`, `created_at`).
 - **`demo_records`**: Tracks IDs of seeded sample data (`id`, `table_name`, `record_id`) so **Clear Demo Data** removes only sample rows without touching your personal entries.
-
----
-
-## Screenshots
-
-> Add screenshots of your running FinTrack application in an `assets/screenshots/` folder and link them below before or after pushing to GitHub.
-
-| View | Description |
-| :--- | :--- |
-| **Dashboard Overview** | KPI summary cards, Income vs. Expenses chart, Category Donut, and Budget Utilisation |
-| **Transactions & CSV** | Searchable ledger, instant category switching, edit/delete, and CSV import/export |
-| **Budgets & Alerts** | Overall and category progress bars with 75%, 90%, and >100% threshold alerts |
-| **Analytics & Reports** | Monthly savings trend, top 5 categories, daily spending trend, and summary insights |
-| **Savings Goals** | Goal cards with target tracking, quick contributions, and completion badges |
 
 ---
 
